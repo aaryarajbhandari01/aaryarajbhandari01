@@ -1,6 +1,6 @@
 
 ## Hi there 👋, I'm Aarya   
-QA Engineer | Sydney 🇦🇺  
+QA Engineer | Melbourne 🇦🇺  
 
 🔗 Connect with me:  
 [https://www.linkedin.com/in/aarya-rajbhandari](https://www.linkedin.com/in/aarya-rajbhandari/)
