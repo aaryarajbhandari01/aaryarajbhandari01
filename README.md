@@ -9,7 +9,8 @@ QA Engineer | Melbourne 🇦🇺
 [QA Portfolio](https://github.com/aaryarajbhandari01/QA-Portfolio) 
 
 📄 CV: 
-[Aarya Rajbhandari - Resume.pdf](https://github.com/user-attachments/files/26745540/Aarya.Rajbhandari.-.Resume.pdf)
+[Aarya_Rajbhandari_CV.pdf](https://github.com/user-attachments/files/36256222/Aarya_Rajbhandari_CV.pdf)
+
 
  
 
